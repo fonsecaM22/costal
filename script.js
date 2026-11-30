@@ -150,6 +150,8 @@ function getActiveLocation(stop) {
 }
 
 function updateTodayCard(){
+  if (!todayStopName) return;
+
   const todayIndex = new Date().getDay();
   const todayStop = schedule[todayIndex];
 
@@ -216,6 +218,8 @@ function renderWeekTabs() {
 function showWeek(next) {
   viewingNext = next;
   renderWeekTabs();
+
+  if (!dayStrip) return;
 
   if (!shownWeek()) {
     showEmptyWeek();
@@ -406,24 +410,57 @@ function updatePanel() {
   mapsBtn.onclick = () => openMaps(stop.address);
 }
 
-document.getElementById('findUsBtn').addEventListener('click', () => {
-  document
-    .getElementById('schedule')
-    .scrollIntoView({
-      behavior: 'smooth'
-    });
-});
+const navToggle = document.getElementById('navToggle');
+const siteHeader = document.querySelector('header');
 
-// Load JSON
-loadSchedule();
-// Re-check every minute so a stop with a second location swaps over
-// automatically, without needing a page reload.
-setInterval(() => {
-  if (!schedule || !schedule.length) return;
+function setNavOpen(open) {
+  if (!siteHeader || !navToggle) return;
+  siteHeader.classList.toggle('nav-open', open);
+  navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+}
 
-  updateTodayCard();
-  if (!viewingNext) updatePanel();
-}, 60 * 1000);
+if (navToggle && siteHeader) {
+  navToggle.addEventListener('click', () => {
+    setNavOpen(!siteHeader.classList.contains('nav-open'));
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') setNavOpen(false);
+  });
+  siteHeader.querySelectorAll('#siteNav a').forEach(link => {
+    link.addEventListener('click', () => setNavOpen(false));
+  });
+}
+
+const findUsBtn = document.getElementById('findUsBtn');
+if (findUsBtn) {
+  findUsBtn.addEventListener('click', () => {
+    setNavOpen(false);
+    const scheduleEl = document.getElementById('schedule');
+    if (scheduleEl) {
+      scheduleEl.scrollIntoView({
+        behavior: 'smooth'
+      });
+    } else {
+      window.location.href = 'index.html#schedule';
+    }
+  });
+}
+
+// Load JSON on pages that show the schedule or today's stop
+const hasScheduleUi = !!(dayStrip && stopName);
+const hasTodayCard = !!todayStopName;
+if (hasScheduleUi || hasTodayCard) {
+  loadSchedule();
+  // Re-check every minute so a stop with a second location swaps over
+  // automatically, without needing a page reload.
+  setInterval(() => {
+    if (!schedule || !schedule.length) return;
+
+    updateTodayCard();
+    if (hasScheduleUi && !viewingNext) updatePanel();
+  }, 60 * 1000);
+}
 
 
   // ---- Menu ----
@@ -536,10 +573,12 @@ setInterval(() => {
   const menuTitle = document.getElementById('menuTitle');
   const menuDesc = document.getElementById('menuDesc');
   const menuItems = document.getElementById('menuItems');
+  const hasFullMenu = !!(pillRow && menuImage && menuKicker && menuTitle && menuDesc && menuItems);
 
   let activeCategory = 'signature';
 
   function renderPills(){
+    if (!pillRow) return;
     pillRow.innerHTML = '';
     Object.keys(menu).forEach(key => {
       const btn = document.createElement('button');
@@ -552,6 +591,9 @@ setInterval(() => {
 
   function selectCategory(key){
     activeCategory = key;
+    if (menu[key] && history.replaceState) {
+      history.replaceState(null, '', '#' + key);
+    }
     renderPills();
     renderMenuPanel();
   }
@@ -570,7 +612,7 @@ setInterval(() => {
       img.src = src.replace(/\.webp$/i, '.jpg');
     }
   }
-  menuImage.addEventListener('error', photoFallback);
+  if (menuImage) menuImage.addEventListener('error', photoFallback);
 
   function itemPhoto(item, cat){
     if ('image' in item) return item.image || '';
@@ -578,6 +620,7 @@ setInterval(() => {
   }
 
   function renderMenuPanel(){
+    if (!menuItems || !menuTitle || !menuDesc || !menuKicker) return;
     const cat = menu[activeCategory];
     const grid = document.querySelector('.menu-grid');
     if (cat.image) {
@@ -622,8 +665,23 @@ setInterval(() => {
     });
   }
 
-  renderPills();
-  renderMenuPanel();
+  function applyMenuHash(){
+    const key = window.location.hash.replace(/^#/, '');
+    if (key && menu[key]) {
+      activeCategory = key;
+    }
+  }
+
+  if (hasFullMenu) {
+    applyMenuHash();
+    renderPills();
+    renderMenuPanel();
+    window.addEventListener('hashchange', () => {
+      applyMenuHash();
+      renderPills();
+      renderMenuPanel();
+    });
+  }
 
   // ---- Item Modal ----
   const itemModal = document.getElementById('itemModal');
@@ -633,9 +691,10 @@ setInterval(() => {
   const modalTags = document.getElementById('modalTags');
   const modalDesc = document.getElementById('modalDesc');
   const modalPrice = document.getElementById('modalPrice');
-  modalImage.addEventListener('error', photoFallback);
+  if (modalImage) modalImage.addEventListener('error', photoFallback);
 
   function openItemModal(item, categoryImage){
+    if (!itemModal) return;
     if (categoryImage) {
       modalImage.hidden = false;
       setPhoto(modalImage, categoryImage);
@@ -660,15 +719,17 @@ setInterval(() => {
     document.body.style.overflow = '';
   }
 
-  modalClose.addEventListener('click', closeItemModal);
+  if (itemModal && modalClose) {
+    modalClose.addEventListener('click', closeItemModal);
 
-  itemModal.addEventListener('click', (e) => {
-    if (e.target === itemModal) closeItemModal();
-  });
+    itemModal.addEventListener('click', (e) => {
+      if (e.target === itemModal) closeItemModal();
+    });
 
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeItemModal();
-  });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeItemModal();
+    });
+  }
 
  
 
