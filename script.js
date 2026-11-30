@@ -490,11 +490,11 @@ setInterval(() => {
     },
     matcha: {
       label:'Matcha',
-      kicker:'First-harvest matcha',
-      desc:'Our matcha lattes are made with first-harvest matcha shipped from Kyoto, Japan every few weeks. All matchas are 16oz. All signature matchas are $8.',
+      kicker:'First harvest ceremonial grade matcha',
+      desc:'Our matcha lattes are made with first harvest ceremonial grade matcha shipped from Kagoshima, Japan every few weeks. All matchas are 16oz. All signature matchas are $8.',
       image: '',
       items: [
-        { name:'Matcha', desc:'First-harvest Matcha, 16oz', tags:'Fresh', price:'$7.00', image: '' },
+        { name:'Matcha', desc:'First harvest ceremonial grade matcha from Kagoshima, Japan, 16oz', tags:'Fresh', price:'$7.00', image: '' },
         { name:'Islamorada Matcha', desc:'Mango + Guava', tags:'Signature Matcha', price:'$8.00', image: '' },
         { name:'Jasmine Honey Matcha', desc:'Jasmine, Honey', tags:'Signature Matcha', price:'$8.00', image: '' },
         { name:'Fruit Matcha', desc:'Mango, Strawberry, Raspberry, or Blueberry', tags:'Signature Matcha', price:'$8.00' },
