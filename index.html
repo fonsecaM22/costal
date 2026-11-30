@@ -5,6 +5,31 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Coastal Crêperie is a Naples food truck serving fresh sweet and savory crepes, specialty coffee and matcha lattes. Book us for community, corporate and private events in Naples, Ave Maria, Marco Island and Southwest Florida.">
 <link rel="canonical" href="https://coastalcreperie.com/">
+<script>
+(function () {
+  var hash = (location.hash || '').replace(/^#/, '');
+  if (!hash) return;
+  var pages = {
+    story: 'story.html',
+    giftcards: 'gift-cards.html',
+    events: 'book.html',
+    book: 'book.html',
+    menu: 'menu.html'
+  };
+  var menuCats = {
+    signature: 1,
+    crepes: 1,
+    savory_crepes: 1,
+    coffee: 1,
+    matcha: 1,
+    lemonade: 1,
+    additions: 1
+  };
+  if (pages[hash]) location.replace(pages[hash]);
+  else if (menuCats[hash]) location.replace('menu.html#' + hash);
+})();
+</script>
+
 <meta property="og:title" content="Coastal Crêperie | Naples Food Truck for Crepes, Coffee &amp; Matcha">
 <meta property="og:description" content="A Naples food truck serving fresh crepes, specialty coffee and matcha lattes. Book us for your next event.">
 <meta property="og:image" content="https://coastalcreperie.com/assets/logo.png">
@@ -52,7 +77,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="style.css?v=20261130b">
+<link rel="stylesheet" href="style.css?v=20261130c">
   <meta name="google-site-verification" content="bLrQ70BhtOHfRo4f6JGcfYjncdXDpcwfXr6_vzjK3Q4" />
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-W7FCZN6PLE"></script>
@@ -74,10 +99,10 @@
     Coastal Créperie
     </div>
   </a>
-  <nav>
+  <nav id="siteNav">
     <ul class="nav__link--list">
       <li class="nav__link--anchor">
-        <a href="https://streetfoodfinder.com/CoastalCreperie" target="_blank">Today</a>
+        <a href="https://streetfoodfinder.com/CoastalCreperie" target="_blank" rel="noopener">Today</a>
       </li>
       <li class="nav__link--anchor">
         <a href="#schedule">Schedule</a>
@@ -89,17 +114,22 @@
         <a href="https://cash.app/$coastalcreperie" target="_blank" rel="noopener">Order ahead</a>
       </li>
       <li class="nav__link--anchor">
-        <a href="#giftcards">Gift cards</a>
+        <a href="gift-cards.html">Gift cards</a>
       </li>
       <li class="nav__link--anchor">
-        <a href="#story">Our Story</a>
+        <a href="story.html">Our Story</a>
       </li>
       <li class="nav__link--anchor">
-        <a href="#events">Book Us</a>
+        <a href="book.html">Book Us</a>
       </li>
     </ul>
   </nav>
-  <button class="find__us--btn" id="findUsBtn" >Find Us</button>
+  <div class="header__actions">
+    <button class="find__us--btn" id="findUsBtn" >Find Us</button>
+    <button class="nav__toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 </header>
 
 <main>
@@ -178,195 +208,11 @@
   <div class="two__stops fade" id="twoStops" style="display:none"></div>
 </section>
 
-<section class="menu__section menu-preview-section" id="menu">
-  <div class="section__eyebrow">The Manifest</div>
-  <h2 class="section__title">Our menu</h2>
-  <p class="menu-preview-intro">Fresh sweet and savory crepes, specialty coffee and first harvest ceremonial grade matcha from Kagoshima, Japan. Made to order on our Naples food truck.</p>
-
-  <div class="menu-preview-grid">
-    <a class="menu-preview-card" href="menu.html#signature">
-      <picture>
-        <source srcset="assets/fifth_steak.webp" type="image/webp">
-        <img src="assets/fifth_steak.jpg" alt="The Fifth Ave Steak crepe from Coastal Crêperie, a Naples food truck" width="800" height="800" loading="lazy" decoding="async">
-      </picture>
-      <div class="preview-copy">
-        <h3>The Fifth Ave Steak</h3>
-        <p>Grilled tri-tip steak with house-made signature sauce.</p>
-        <span class="preview-price">$18.00</span>
-      </div>
-    </a>
-    <a class="menu-preview-card" href="menu.html#crepes">
-      <picture>
-        <source srcset="assets/berry_bliss.webp" type="image/webp">
-        <img src="assets/berry_bliss.jpg" alt="The Berry Bliss crepe from Coastal Crêperie, a Naples food truck" width="800" height="800" loading="lazy" decoding="async">
-      </picture>
-      <div class="preview-copy">
-        <h3>The Berry Bliss</h3>
-        <p>Nutella, fresh berries and dark chocolate.</p>
-        <span class="preview-price">$13.00</span>
-      </div>
-    </a>
-    <a class="menu-preview-card" href="menu.html#savory_crepes">
-      <picture>
-        <source srcset="assets/capri_sun.webp" type="image/webp">
-        <img src="assets/capri_sun.jpg" alt="The Capri Sun crepe from Coastal Crêperie, a Naples food truck" width="800" height="800" loading="lazy" decoding="async">
-      </picture>
-      <div class="preview-copy">
-        <h3>The Capri Sun</h3>
-        <p>Fresh mozzarella, pesto, tomatoes and arugula.</p>
-        <span class="preview-price">$14.00</span>
-      </div>
-    </a>
-    <a class="menu-preview-card" href="menu.html#coffee">
-      <picture>
-        <source srcset="assets/coffee.webp" type="image/webp">
-        <img src="assets/coffee.jpg" alt="Specialty coffee from Coastal Crêperie, a Naples food truck" width="800" height="800" loading="lazy" decoding="async">
-      </picture>
-      <div class="preview-copy">
-        <h3>Cookie Butter Latte</h3>
-        <p>A 16oz signature latte with freshly roasted coffee.</p>
-        <span class="preview-price">$7.50</span>
-      </div>
-    </a>
-  </div>
-
-  <div class="menu-preview-cta">
-    <a class="order__btn" href="menu.html">See full menu</a>
-  </div>
-</section>
-
-
-
-<section class="story-section" id="story">
-  <div class="story-grid">
-    <div class="story-copy">
-      <div class="section__eyebrow">Our Story</div>
-      <h2 class="story__title">Not just another crepe truck</h2>
-      <p>
-        Coastal Crêperie started in December 2025 as a family-owned food truck in Naples and Ave Maria with one goal: make crepes the way they should be made.
-The batter we use is a family recipe carried for generations. I learned it from my grandmother, and we still make it the same way.
-Not three strawberries on a plate. Not batter poured from a mix. Not coffee from a bag that’s been sitting around.
-We cook every crepe to order on a professional Krampouz griddle. We use free-range eggs, extra virgin olive oil, halal chicken tenderloins, and Black Angus tri-tip. Our matcha is first harvest ceremonial grade matcha from Kagoshima, Japan, shipped to us every few weeks. Our coffee beans are freshly roasted by a local roaster.
-We are a family business. We show up at farmers markets, hospitals, universities, apartments, and community clubhouses because that’s where people actually live, and that’s where good food belongs.
-      </p>
-      
-    </div>
-    <div class="story-image">
-      <picture>
-        <source srcset="assets/family.webp" type="image/webp">
-        <img src="assets/family.jpg" alt="Smiling at the service window of the Coastal Crêperie food truck in Naples, FL"
-        width="1200"
-        height="1600"
-        loading="lazy"
-        decoding="async">
-      </picture>
-    </div>
-  </div>
-</section>
-
-
-<section class="giftcards-section" id="giftcards">
-  <div class="giftcards-grid">
-    <div class="giftcards-image">
-      <picture>
-        <source srcset="assets/gift-card-front.webp" type="image/webp">
-        <img src="assets/gift-card-front.jpg" alt="Coastal Crêperie gift card for crepes, coffee and matcha from a Naples food truck" width="1500" height="844">
-      </picture>
-    </div>
-    <div class="giftcards-copy">
-      <div class="section__eyebrow">This holiday</div>
-      <h2 class="section__title">Gift cards</h2>
-      <p>The sweetest gift this holiday is a Coastal Crêperie gift card. Give crepes, coffee and matcha from your favorite Naples food truck. Choose $10, $25, $50 or $100, or any amount you like. Sent by text or email, and they never expire.</p>
-      <a class="order__btn" href="https://app.squareup.com/gift/MLSBS6P23AJY7/order" target="_blank" rel="noopener">Buy a gift card</a>
-    </div>
-  </div>
-</section>
-
-<section class="events__section" id="events">
-  <div class="section__eyebrow">Book Us</div>
-  <h2 class="section__title">Event catering in Naples and Southwest Florida</h2>
-  <p class="events__intro">From community gatherings and corporate events to private parties and celebrations, we bring fresh crepes and handcrafted drinks right to your guests. Every event is different, so we create a customized menu tailored to your needs. Tell us about your event and we will put together the right options for you.</p>
-
-  <div class="packages">
-    <div class="package">
-      <h3>Custom Menu</h3>
-      <p>A menu tailored to your guests, your occasion and your style.</p>
-    </div>
-    <div class="package">
-      <h3>Crepes and Drinks</h3>
-      <p>Sweet and savory crepes made to order, plus signature coffee, matcha and fresh lemonade.</p>
-    </div>
-    <div class="package">
-      <h3>Flexible Options</h3>
-      <p>Service that fits your group size, schedule and location across Southwest Florida.</p>
-    </div>
-  </div>
-
-  <div class="booking__card">
-    <h3 class="booking__title">Request a custom menu</h3>
-    <p class="booking__lead">Share a few details and we will get back to you with a menu made for your event.</p>
-
-    <form class="booking__form" id="bookingForm" novalidate>
-      <input type="text" name="_honey" class="booking__honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-      <div class="booking__grid">
-        <label class="booking__field">
-          <span>Name</span>
-          <input type="text" name="name" autocomplete="name" required>
-        </label>
-        <label class="booking__field">
-          <span>Email</span>
-          <input type="email" name="email" autocomplete="email" required>
-        </label>
-        <label class="booking__field">
-          <span>Phone</span>
-          <input type="tel" name="phone" autocomplete="tel" required>
-        </label>
-        <label class="booking__field">
-          <span>Event date</span>
-          <input type="date" name="event_date" required>
-        </label>
-        <label class="booking__field">
-          <span>Event location or community</span>
-          <input type="text" name="event_location" required>
-        </label>
-        <label class="booking__field">
-          <span>Estimated guest count</span>
-          <input type="number" name="guest_count" min="1" step="1" inputmode="numeric" required>
-        </label>
-        <label class="booking__field booking__field--full">
-          <span>Type of event</span>
-          <select name="event_type" required>
-            <option value="" disabled selected>Choose one</option>
-            <option>Community event</option>
-            <option>Corporate</option>
-            <option>Private party</option>
-            <option>Other</option>
-          </select>
-        </label>
-        <label class="booking__field booking__field--full">
-          <span>Message <em>(optional)</em></span>
-          <textarea name="message" rows="4" placeholder="Tell us about your event, timing or any special requests."></textarea>
-        </label>
-      </div>
-
-      <button type="submit" class="maps__btn btn booking__submit" id="bookingSubmit">Send inquiry</button>
-      <p class="booking__status" id="bookingStatus" role="status" aria-live="polite"></p>
-    </form>
-  </div>
-
-  <p class="events__note">Prefer to reach us directly? Email or call us anytime.</p>
-  <div class="events__actions">
-    <a class="maps__btn btn" href="mailto:coastalcreperie@gmail.com?subject=Event%20booking%20inquiry">Email Coastalcreperie@gmail.com</a>
-    <a class="maps__btn btn events__btn--outline" href="tel:+19515221260">Call or text 951-522-1260</a>
-  </div>
-</section>
-
 </main>
 
 <footer>
   <figure class="footer__logo">
-    <a href="#">
+    <a href="index.html">
     <img src="assets/logo-250.webp" alt="Coastal Créperie logo" width="250" height="249">
     </a>
   </figure>
@@ -393,7 +239,7 @@ We are a family business. We show up at farmers markets, hospitals, universities
   <div class="footer-fine">© 2026 COASTAL CRÉPERIE · NAPLES · SOUTHWEST FLORIDA</div>
 </footer>
 
-<script src="script.js?v=20261130b" defer></script>
+<script src="script.js?v=20261130c" defer></script>
 
 </body>
 </html>

@@ -410,9 +410,32 @@ function updatePanel() {
   mapsBtn.onclick = () => openMaps(stop.address);
 }
 
+const navToggle = document.getElementById('navToggle');
+const siteHeader = document.querySelector('header');
+
+function setNavOpen(open) {
+  if (!siteHeader || !navToggle) return;
+  siteHeader.classList.toggle('nav-open', open);
+  navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+}
+
+if (navToggle && siteHeader) {
+  navToggle.addEventListener('click', () => {
+    setNavOpen(!siteHeader.classList.contains('nav-open'));
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') setNavOpen(false);
+  });
+  siteHeader.querySelectorAll('#siteNav a').forEach(link => {
+    link.addEventListener('click', () => setNavOpen(false));
+  });
+}
+
 const findUsBtn = document.getElementById('findUsBtn');
 if (findUsBtn) {
   findUsBtn.addEventListener('click', () => {
+    setNavOpen(false);
     const scheduleEl = document.getElementById('schedule');
     if (scheduleEl) {
       scheduleEl.scrollIntoView({

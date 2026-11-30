@@ -750,7 +750,7 @@
   @media (max-width:860px){
     .story-section{padding:60px 22px;}
     .story-grid{grid-template-columns:1fr;gap:36px;}
-    .story__ttile h2{font-size:2.2rem;}
+    .story__title{font-size:2.2rem;}
   }
 
   /* ---------- FOOTER ---------- */
@@ -1227,3 +1227,80 @@
   @media (max-width:520px){
     .stops__badge{font-size:.52rem;padding:3px 6px;}
   }
+
+  /* ---------- HEADER ACTIONS + MOBILE NAV ---------- */
+  .header__actions{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    flex-shrink:0;
+  }
+  .nav__link--anchor a[aria-current="page"]{
+    color:var(--gold-text);
+  }
+  .nav__toggle{
+    display:none;
+    width:42px;
+    height:42px;
+    padding:0;
+    border:none;
+    background:transparent;
+    cursor:pointer;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:5px;
+  }
+  .nav__toggle span{
+    display:block;
+    width:20px;
+    height:2px;
+    background:var(--navy-deep);
+    border-radius:1px;
+    transition:transform .2s ease, opacity .2s ease;
+  }
+  header.nav-open .nav__toggle span:nth-child(1){
+    transform:translateY(7px) rotate(45deg);
+  }
+  header.nav-open .nav__toggle span:nth-child(2){
+    opacity:0;
+  }
+  header.nav-open .nav__toggle span:nth-child(3){
+    transform:translateY(-7px) rotate(-45deg);
+  }
+  @media (max-width:900px){
+    .nav__toggle{display:inline-flex;}
+    header.nav-open nav{
+      display:block;
+      position:absolute;
+      top:100%;
+      left:0;
+      right:0;
+      background:var(--sand);
+      border-bottom:1px solid var(--line);
+      box-shadow:0 12px 24px rgba(28,49,68,.12);
+      padding:6px 22px 16px;
+      z-index:30;
+    }
+    header.nav-open .nav__link--list{
+      flex-direction:column;
+      align-items:stretch;
+      gap:0;
+    }
+    header.nav-open .nav__link--anchor{
+      width:100%;
+      padding-bottom:0;
+      border-bottom:1px solid var(--line);
+    }
+    header.nav-open .nav__link--anchor a{
+      display:block;
+      padding:14px 0;
+      font-size:.9rem;
+      letter-spacing:1.2px;
+    }
+  }
+  @media (max-width:520px){
+    .nav__title{font-size:1.2rem;}
+    .find__us--btn{padding:11px 16px;}
+  }
+  .schedule{scroll-margin-top:12px;}
