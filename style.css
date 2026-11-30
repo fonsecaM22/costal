@@ -1334,3 +1334,31 @@
   @media (max-width:520px){
     .gift-strip__inner{flex-direction:column;align-items:flex-start;}
   }
+
+  /* ---------- HOME PHOTO ---------- */
+  .home-photo{
+    padding:0 48px 90px;
+    max-width:1120px;
+    margin:0 auto;
+  }
+  .home-photo__figure{
+    margin:0;
+    max-width:1024px;
+    margin-left:auto;
+    margin-right:auto;
+  }
+  .home-photo__figure picture,
+  .home-photo__figure img{
+    display:block;
+    width:100%;
+  }
+  /* Show the whole photo, never cropped */
+  .home-photo__figure img{
+    height:auto;
+    object-fit:contain;
+    border-radius:14px;
+    box-shadow:0 10px 28px rgba(28,49,68,.12);
+  }
+  @media (max-width:900px){
+    .home-photo{padding:0 22px 60px;}
+  }
