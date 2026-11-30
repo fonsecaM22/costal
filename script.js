@@ -507,7 +507,7 @@ if (hasScheduleUi || hasTodayCard) {
       label:'Coffee',
       kicker:'Freshly roasted coffee',
       desc:'Specialty coffee made with beans freshly roasted by a local roaster. Enjoy any latte hot or iced, and top it with vanilla cold foam. All lattes are 16oz. All signature lattes are $7.50.',
-      image: './assets/coffee.webp',
+      image: '',
       items: [
         { name:'Espresso', desc:'Classic', tags:'Classics', price:'$4.00' },
         { name:'Cappuccino', desc:'Classic', tags:'Classics', price:'$6.00' },
