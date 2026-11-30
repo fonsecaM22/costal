@@ -560,6 +560,7 @@
     display:none;
   }
   .menu-copy .section-eyebrow{margin-bottom:10px;}
+  .menu-copy h2,
   .menu-copy h3{
     font-size:2.4rem;
     margin-bottom:16px;
@@ -619,6 +620,91 @@
     .menu-grid{grid-template-columns:1fr;}
     .menu-image img{max-height:min(60vh, 480px);}
     .menu-section{padding:60px 32px 70px;}
+    .menu__section{padding:60px 22px 70px;}
+  }
+
+  .menu-page-intro,
+  .menu-preview-intro{
+    color:var(--muted);
+    font-size:1rem;
+    line-height:1.7;
+    max-width:580px;
+    margin:-12px 0 36px;
+  }
+  .menu-preview-section .section__title{
+    margin-bottom:18px;
+  }
+  .menu-preview-grid{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:22px;
+    margin-bottom:36px;
+  }
+  .menu-preview-card{
+    display:flex;
+    flex-direction:column;
+    background:var(--white);
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 8px 24px rgba(28,49,68,.08);
+    transition:transform .18s ease, box-shadow .18s ease;
+    color:inherit;
+  }
+  .menu-preview-card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 14px 28px rgba(28,49,68,.14);
+  }
+  .menu-preview-card picture,
+  .menu-preview-card img{
+    width:100%;
+    display:block;
+  }
+  /* Show the whole food photo, never cropped */
+  .menu-preview-card img{
+    height:auto;
+    max-height:220px;
+    object-fit:contain;
+    background:var(--sand);
+  }
+  .menu-preview-card .preview-copy{
+    padding:16px 18px 20px;
+    display:flex;
+    flex-direction:column;
+    flex:1;
+  }
+  .menu-preview-card h3{
+    font-family:'Jost',sans-serif;
+    font-weight:500;
+    font-size:1.02rem;
+    color:var(--teal-text);
+    margin-bottom:6px;
+  }
+  .menu-preview-card p{
+    font-size:.85rem;
+    color:var(--muted);
+    line-height:1.45;
+    margin-bottom:12px;
+    flex:1;
+  }
+  .menu-preview-card .preview-price{
+    font-family:'Cormorant Garamond', serif;
+    font-size:1.15rem;
+    color:var(--navy);
+  }
+  .menu-preview-cta{
+    display:flex;
+    justify-content:flex-start;
+  }
+  @media (max-width:900px){
+    .menu-preview-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:520px){
+    .menu-preview-section{padding:20px 22px 40px;}
+    .menu-preview-intro{margin:-8px 0 16px;}
+    .menu-preview-grid{gap:12px;margin-bottom:20px;}
+    .menu-preview-card img{max-height:120px;}
+    .menu-preview-card .preview-copy{padding:12px 14px 14px;}
+    .menu-preview-card p{margin-bottom:8px;}
   }
 
   /* ---------- OUR STORY ---------- */

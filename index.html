@@ -52,7 +52,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="style.css?v=20261130a">
+<link rel="stylesheet" href="style.css?v=20261130b">
   <meta name="google-site-verification" content="bLrQ70BhtOHfRo4f6JGcfYjncdXDpcwfXr6_vzjK3Q4" />
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-W7FCZN6PLE"></script>
@@ -66,14 +66,14 @@
 <body>
 
 <header>
-  <div class="brand">
+  <a class="brand" href="index.html">
     <figure class="logo">
       <img src="assets/logo-250.webp" alt="Coastal Créperie logo" width="250" height="249">
     </figure>
     <div class="nav__title serif">
     Coastal Créperie
     </div>
-  </div>
+  </a>
   <nav>
     <ul class="nav__link--list">
       <li class="nav__link--anchor">
@@ -83,7 +83,7 @@
         <a href="#schedule">Schedule</a>
       </li>
       <li class="nav__link--anchor">
-        <a href="#menu">Menu</a>
+        <a href="menu.html">Menu</a>
       </li>
       <li class="nav__link--anchor">
         <a href="https://cash.app/$coastalcreperie" target="_blank" rel="noopener">Order ahead</a>
@@ -178,31 +178,60 @@
   <div class="two__stops fade" id="twoStops" style="display:none"></div>
 </section>
 
-<section class="menu__section" id="menu">
+<section class="menu__section menu-preview-section" id="menu">
   <div class="section__eyebrow">The Manifest</div>
-  <h2 class="section__title">Full menu</h2>
+  <h2 class="section__title">Our menu</h2>
+  <p class="menu-preview-intro">Fresh sweet and savory crepes, specialty coffee and first harvest ceremonial grade matcha from Kagoshima, Japan. Made to order on our Naples food truck.</p>
 
-  <div class="menu__order">
-    <div class="order__btns">
-      <a class="order__btn" href="https://cash.app/$coastalcreperie" target="_blank" rel="noopener">Order ahead</a>
-      <a class="gift__btn" href="https://app.squareup.com/gift/MLSBS6P23AJY7/order" target="_blank" rel="noopener">Gift cards</a>
-    </div>
-    <p class="order__note">Order ahead for pickup at today's stop</p>
+  <div class="menu-preview-grid">
+    <a class="menu-preview-card" href="menu.html#signature">
+      <picture>
+        <source srcset="assets/fifth_steak.webp" type="image/webp">
+        <img src="assets/fifth_steak.jpg" alt="The Fifth Ave Steak crepe from Coastal Crêperie, a Naples food truck" width="800" height="800" loading="lazy" decoding="async">
+      </picture>
+      <div class="preview-copy">
+        <h3>The Fifth Ave Steak</h3>
+        <p>Grilled tri-tip steak with house-made signature sauce.</p>
+        <span class="preview-price">$18.00</span>
+      </div>
+    </a>
+    <a class="menu-preview-card" href="menu.html#crepes">
+      <picture>
+        <source srcset="assets/berry_bliss.webp" type="image/webp">
+        <img src="assets/berry_bliss.jpg" alt="The Berry Bliss crepe from Coastal Crêperie, a Naples food truck" width="800" height="800" loading="lazy" decoding="async">
+      </picture>
+      <div class="preview-copy">
+        <h3>The Berry Bliss</h3>
+        <p>Nutella, fresh berries and dark chocolate.</p>
+        <span class="preview-price">$13.00</span>
+      </div>
+    </a>
+    <a class="menu-preview-card" href="menu.html#savory_crepes">
+      <picture>
+        <source srcset="assets/capri_sun.webp" type="image/webp">
+        <img src="assets/capri_sun.jpg" alt="The Capri Sun crepe from Coastal Crêperie, a Naples food truck" width="800" height="800" loading="lazy" decoding="async">
+      </picture>
+      <div class="preview-copy">
+        <h3>The Capri Sun</h3>
+        <p>Fresh mozzarella, pesto, tomatoes and arugula.</p>
+        <span class="preview-price">$14.00</span>
+      </div>
+    </a>
+    <a class="menu-preview-card" href="menu.html#coffee">
+      <picture>
+        <source srcset="assets/coffee.webp" type="image/webp">
+        <img src="assets/coffee.jpg" alt="Specialty coffee from Coastal Crêperie, a Naples food truck" width="800" height="800" loading="lazy" decoding="async">
+      </picture>
+      <div class="preview-copy">
+        <h3>Cookie Butter Latte</h3>
+        <p>A 16oz signature latte with freshly roasted coffee.</p>
+        <span class="preview-price">$7.50</span>
+      </div>
+    </a>
   </div>
 
-  <div class="pill__row" id="pillRow"></div>
-
-  <div class="menu-grid">
-    <div class="menu-image">
-      <img id="menuImage" src="./assets/fifth_steak.webp"
-      alt="Signature Crepes from Coastal Crêperie food truck in Naples, FL">
-    </div>
-    <div class="menu-copy">
-      <div class="section-eyebrow" id="menuKicker">From the griddle</div>
-      <h3 id="menuTitle" class="fade">Crepes</h3>
-      <p id="menuDesc" class="fade">Batter rested overnight, spun thin on a hot cast-iron griddle and folded to order.</p>
-      <div class="menu-items fade" id="menuItems"></div>
-    </div>
+  <div class="menu-preview-cta">
+    <a class="order__btn" href="menu.html">See full menu</a>
   </div>
 </section>
 
@@ -364,20 +393,7 @@ We are a family business. We show up at farmers markets, hospitals, universities
   <div class="footer-fine">© 2026 COASTAL CRÉPERIE · NAPLES · SOUTHWEST FLORIDA</div>
 </footer>
 
-<div class="modal-overlay" id="itemModal">
-  <div class="modal-box">
-    <button class="modal-close" id="modalClose" aria-label="Close"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z"/></svg></button>
-    <img class="modal-image" id="modalImage" alt="" hidden>
-    <div class="modal-content">
-      <h3 id="modalName"></h3>
-      <p class="modal-tags" id="modalTags"></p>
-      <p class="modal-desc" id="modalDesc"></p>
-      <p class="modal-price" id="modalPrice"></p>
-    </div>
-  </div>
-</div>
-
-<script src="script.js?v=20261119a" defer></script>
+<script src="script.js?v=20261130b" defer></script>
 
 </body>
 </html>
