@@ -290,6 +290,39 @@
     outline:2px solid var(--navy-deep);
     outline-offset:3px;
   }
+  .order__btns{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    align-items:center;
+  }
+  .gift__btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    background:var(--white);
+    color:var(--teal-text);
+    font-size:.75rem;
+    font-weight:600;
+    letter-spacing:1.2px;
+    padding:11px 26px;
+    min-height:44px;
+    border-radius:30px;
+    border:2px solid var(--teal);
+    cursor:pointer;
+    box-shadow:0 2px 6px rgba(7,147,165,.16);
+    transition:transform .18s ease, background .18s ease, box-shadow .18s ease, color .18s ease;
+  }
+  .gift__btn:hover{
+    background:var(--teal);
+    color:#fff;
+    transform:translateY(-1px);
+    box-shadow:0 6px 14px rgba(7,147,165,.28);
+  }
+  .gift__btn:focus-visible{
+    outline:2px solid var(--navy-deep);
+    outline-offset:3px;
+  }
   .order__note{
     margin-top:10px;
     font-size:.88rem;
@@ -434,6 +467,13 @@
     to{opacity:1; transform:translateY(0);}
   }
 
+  @media (max-width:1200px){
+    .nav__link--list{gap:22px;}
+  }
+  @media (max-width:1100px){
+    header{padding:16px 28px;}
+    .nav__link--list{gap:16px;}
+  }
   @media (max-width:900px){
     header{padding:16px 22px;}
     nav{display:none;}
@@ -813,6 +853,47 @@
   font-size:1.4rem;
   color:var(--navy);
 }
+
+  /* ---------- GIFT CARDS ---------- */
+  .giftcards-section{
+    padding:90px 48px 100px;
+    background:var(--cream);
+    scroll-margin-top:12px;
+  }
+  .giftcards-grid{
+    max-width:1120px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:1.1fr 0.9fr;
+    gap:56px;
+    align-items:center;
+  }
+  .giftcards-section .section__title{
+    margin-bottom:22px;
+  }
+  .giftcards-copy p{
+    color:var(--ink);
+    font-size:1rem;
+    line-height:1.7;
+    max-width:460px;
+    margin-bottom:28px;
+  }
+  .giftcards-image picture,
+  .giftcards-image img{
+    width:100%;
+    height:auto;
+    display:block;
+  }
+  .giftcards-image img{
+    object-fit:contain;
+    border-radius:14px;
+    box-shadow:0 18px 40px rgba(28,49,68,.16);
+    background:transparent;
+  }
+  @media (max-width:860px){
+    .giftcards-section{padding:56px 22px 70px;}
+    .giftcards-grid{grid-template-columns:1fr;gap:28px;}
+  }
 
   /* ---------- EVENTS / BOOK US ---------- */
   .events__section{
