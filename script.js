@@ -767,7 +767,7 @@ if (hasScheduleUi || hasTodayCard) {
       // Honeypot: real visitors never fill this in
       if (data._honey) return;
 
-      data._subject = 'New event inquiry from website';
+      data._subject = 'New booking request from website';
       data._template = 'table';
       data._captcha = 'false';
 
@@ -792,15 +792,15 @@ if (hasScheduleUi || hasTodayCard) {
         bookingForm.innerHTML = `
           <div class="booking__thanks">
             <h3>Thank you!</h3>
-            <p>We received your inquiry and will get back to you soon with a menu made for your event.</p>
+            <p>We received your booking request and will get back to you soon.</p>
           </div>
         `;
       } catch (err) {
         console.warn('Booking form error:', err);
-        bookingStatus.innerHTML = 'Sorry, something went wrong sending your inquiry. Please email us at <a href="mailto:coastalcreperie@gmail.com">coastalcreperie@gmail.com</a> or call 951-522-1260.';
+        bookingStatus.innerHTML = 'Sorry, something went wrong sending your booking request. Please email us at <a href="mailto:coastalcreperie@gmail.com">coastalcreperie@gmail.com</a> or call 951-522-1260.';
         bookingStatus.classList.add('error');
         bookingSubmit.disabled = false;
-        bookingSubmit.textContent = 'Send inquiry';
+        bookingSubmit.textContent = 'Request a Booking';
       }
     });
 
