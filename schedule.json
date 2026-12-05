@@ -377,6 +377,94 @@
         "mon": "Dec",
         "closed": true
       }
+    ],
+    "2026-12-20": [
+      {
+        "dow": "SUN",
+        "date": 20,
+        "mon": "Dec",
+        "closed": true
+      },
+      {
+        "dow": "MON",
+        "date": 21,
+        "mon": "Dec",
+        "closed": true
+      },
+      {
+        "dow": "TUE",
+        "date": 22,
+        "mon": "Dec",
+        "closed": true
+      },
+      {
+        "dow": "WED",
+        "date": 23,
+        "mon": "Dec",
+        "closed": true
+      },
+      {
+        "dow": "THU",
+        "date": 24,
+        "mon": "Dec",
+        "closed": true
+      },
+      {
+        "dow": "FRI",
+        "date": 25,
+        "mon": "Dec",
+        "closed": true
+      },
+      {
+        "dow": "SAT",
+        "date": 26,
+        "mon": "Dec",
+        "closed": true
+      }
+    ],
+    "2026-12-27": [
+      {
+        "dow": "SUN",
+        "date": 27,
+        "mon": "Dec",
+        "closed": true
+      },
+      {
+        "dow": "MON",
+        "date": 28,
+        "mon": "Dec",
+        "closed": true
+      },
+      {
+        "dow": "TUE",
+        "date": 29,
+        "mon": "Dec",
+        "closed": true
+      },
+      {
+        "dow": "WED",
+        "date": 30,
+        "mon": "Dec",
+        "closed": true
+      },
+      {
+        "dow": "THU",
+        "date": 31,
+        "mon": "Dec",
+        "closed": true
+      },
+      {
+        "dow": "FRI",
+        "date": 1,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "SAT",
+        "date": 2,
+        "mon": "Jan",
+        "closed": true
+      }
     ]
   }
 }
