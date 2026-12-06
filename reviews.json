@@ -5,17 +5,80 @@
     "url": "https://www.google.com/maps?cid=1665051108159599121"
   },
   "reviews": [
-    { "name": "Aleksandra S.", "source": "Google", "rating": 5, "text": "Omg by far the best crepes ever. If there was a 10 star rating I would definitely give it." },
-    { "name": "Amy R.", "source": "Facebook", "rating": null, "text": "Best. Crepes. Ever. Highly Recommend!!" },
-    { "name": "Cynthia R.", "source": "Yelp", "rating": null, "text": "If I could give this food truck 100 stars, I would. The quality is so beyond outstanding that they could absolutely drive up to 5th avenue and be a restaurant." },
-    { "name": "Simeon K.", "source": "Google", "rating": 5, "text": "Wow!!! Such amazing food and wonderful people!!! The iced banana bread latte is a MUST!!" },
-    { "name": "Ashley D.", "source": "Facebook", "rating": null, "text": "The Fifth Ave Steak and the lemonade is amazing!!! I was craving it for a full month and was so happy to see them again today! My 4yr old also fell in love with everything as well, highly recommend for everyone. ❤️" },
-    { "name": "Ton I.", "source": "Google", "rating": 5, "text": "I had the 5th Ave steak crepe and the sauce was to die for. Will def be back soon ❤️❤️❤️" },
-    { "name": "Andrew L.", "source": "Facebook", "rating": null, "text": "Absolutely delicious!! I was very impressed and would recommend!" },
-    { "name": "Collin G.", "source": "Yelp", "rating": null, "text": "best crépe I've had, very good! You will not be disappointed! The service is amazing as Well" },
-    { "name": "Olga B.", "source": "Facebook", "rating": null, "text": "Delicious crepes with a great variety of fillings and amazing, aromatic coffee. My family loved the creative hot and cold drinks as well. Our entire order was prepared and served very quickly, and they took the time to clarify details, which shows excellent customer service." },
-    { "name": "Mike M.", "source": "Google", "rating": 5, "text": "So many interesting crepes to enjoy like this yummy crepe filled with Nutella and banana." },
-    { "name": "Joshua V.", "source": "Facebook", "rating": null, "text": "This has to be one of the best crepes in naples very nice and fresh." },
-    { "name": "Ronald T.", "source": "Google", "rating": 5, "text": "Simply delicious!!" }
-  ]
+    {
+      "name": "Aleksandra S.",
+      "source": "Google",
+      "rating": 5,
+      "text": "Omg by far the best crepes ever. If there was a 10 star rating I would definitely give it."
+    },
+    {
+      "name": "Amy R.",
+      "source": "Facebook",
+      "rating": null,
+      "text": "Best. Crepes. Ever. Highly Recommend!!"
+    },
+    {
+      "name": "Cynthia R.",
+      "source": "Yelp",
+      "rating": 5,
+      "text": "If I could give this food truck 100 stars, I would. The quality is so beyond outstanding that they could absolutely drive up to 5th avenue and be a restaurant. The taste, the flavors, the ingredients. And the ideas of what they've combined are second to none. We had them at our community last night. Every single person who came through, commented on how delicious everything was, and how much they loved it. Many people asked when we would have them back. I could not recommend this food truck enough. In addition to the food taste and quality being off the charts, they were punctual, they communicate ahead of time, and I was completely confident the entire time that they would show up and do what they said they would. Because they communicated well and ahead of time. As the person in charge of bringing food trucks to the neighborhood, it can sometimes be a little scary, if you think that someone's not going to show up. I had none of those fears with Coastal Creperie. The food is outstanding, the people are so kind, and their work ethic is top notch. 100 stars."
+    },
+    {
+      "name": "Simeon K.",
+      "source": "Google",
+      "rating": 5,
+      "text": "Wow!!! Such amazing food and wonderful people!!! The iced banana bread latte is a MUST!!"
+    },
+    {
+      "name": "Ashley D.",
+      "source": "Facebook",
+      "rating": null,
+      "text": "The Fifth Ave Steak and the lemonade is amazing!!! I was craving it for a full month and was so happy to see them again today! My 4yr old also fell in love with everything as well, highly recommend for everyone. ❤️"
+    },
+    {
+      "name": "Ton I.",
+      "source": "Google",
+      "rating": 5,
+      "text": "I had the 5th Ave steak crepe and the sauce was to die for. Will def be back soon ❤️❤️❤️"
+    },
+    {
+      "name": "Andrew L.",
+      "source": "Facebook",
+      "rating": null,
+      "text": "Absolutely delicious!! I was very impressed and would recommend!"
+    },
+    {
+      "name": "Collin G.",
+      "source": "Yelp",
+      "rating": 5,
+      "text": "best crépe I've had, very good! You will not be disappointed! The service is amazing as Well"
+    },
+    {
+      "name": "Olga B.",
+      "source": "Facebook",
+      "rating": null,
+      "text": "Delicious crepes with a great variety of fillings and amazing, aromatic coffee. My family loved the creative hot and cold drinks as well. Our entire order was prepared and served very quickly, and they took the time to clarify details, which shows excellent customer service."
+    },
+    {
+      "name": "Mike M.",
+      "source": "Google",
+      "rating": 5,
+      "text": "So many interesting crepes to enjoy like this yummy crepe filled with Nutella and banana."
+    },
+    {
+      "name": "Joshua V.",
+      "source": "Facebook",
+      "rating": null,
+      "text": "This has to be one of the best crepes in naples very nice and fresh."
+    },
+    {
+      "name": "Ronald T.",
+      "source": "Google",
+      "rating": 5,
+      "text": "Simply delicious!!"
+    }
+  ],
+  "yelp": {
+    "url": "https://www.yelp.com/biz/coastal-creperie-naples"
+  }
 }

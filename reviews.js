@@ -5,14 +5,40 @@
   var dotsEl = root.querySelector('.reviews__dots');
   var summary = root.querySelector('.reviews__summary');
   var link = root.querySelector('.reviews__link');
+  var yelpLink = root.querySelector('.reviews__link--yelp');
   var INTERVAL = 6000;
+  var LONG = 400;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var slides = [], dots = [], index = 0, timer = null, paused = false;
+  var slides = [], dots = [], index = 0, timer = null, paused = false, expanded = false;
 
   function stars(n) {
     var s = '';
     for (var i = 0; i < n; i++) s += '\u2605';
     return s;
+  }
+
+  function collapse() {
+    slides.forEach(function (fig) {
+      if (!fig.classList.contains('is-expanded')) return;
+      fig.classList.remove('is-expanded');
+      var btn = fig.querySelector('.reviews__more');
+      if (btn) {
+        btn.setAttribute('aria-expanded', 'false');
+        btn.textContent = 'Read more';
+      }
+    });
+    expanded = false;
+  }
+
+  function toggleMore(fig, btn) {
+    var open = !fig.classList.contains('is-expanded');
+    collapse();
+    if (open) {
+      fig.classList.add('is-expanded');
+      btn.setAttribute('aria-expanded', 'true');
+      btn.textContent = 'Read less';
+      expanded = true;
+    }
   }
 
   function build(data) {
@@ -22,7 +48,8 @@
     dotsEl.textContent = '';
     list.forEach(function (r, i) {
       var fig = document.createElement('figure');
-      fig.className = 'reviews__slide' + (i === 0 ? ' is-active' : '');
+      var long = (r.text || '').length > LONG;
+      fig.className = 'reviews__slide' + (i === 0 ? ' is-active' : '') + (long ? ' is-long' : '');
       if (i !== 0) fig.setAttribute('aria-hidden', 'true');
       if (r.rating) {
         var st = document.createElement('div');
@@ -33,10 +60,25 @@
         fig.appendChild(st);
       }
       var bq = document.createElement('blockquote');
+      bq.className = 'reviews__quote';
+      if (long) bq.id = 'review-quote-' + i;
       bq.textContent = '\u201C' + r.text + '\u201D';
+      fig.appendChild(bq);
+      if (long) {
+        var more = document.createElement('button');
+        more.type = 'button';
+        more.className = 'reviews__more';
+        more.setAttribute('aria-expanded', 'false');
+        more.setAttribute('aria-controls', bq.id);
+        more.textContent = 'Read more';
+        more.addEventListener('click', function (e) {
+          e.stopPropagation();
+          toggleMore(fig, more);
+        });
+        fig.appendChild(more);
+      }
       var cap = document.createElement('figcaption');
       cap.textContent = r.name + ' on ' + r.source;
-      fig.appendChild(bq);
       fig.appendChild(cap);
       stage.appendChild(fig);
       slides.push(fig);
@@ -55,10 +97,12 @@
       }
       if (link && data.google.url) link.href = data.google.url;
     }
+    if (yelpLink && data.yelp && data.yelp.url) yelpLink.href = data.yelp.url;
     if (slides.length > 1 && !reduce) start();
   }
 
   function show(i) {
+    collapse();
     slides[index].classList.remove('is-active');
     slides[index].setAttribute('aria-hidden', 'true');
     dots[index].classList.remove('is-active');
@@ -70,7 +114,7 @@
 
   function start() {
     stop();
-    timer = setInterval(function () { if (!paused) show(index + 1); }, INTERVAL);
+    timer = setInterval(function () { if (!paused && !expanded) show(index + 1); }, INTERVAL);
   }
   function stop() { if (timer) { clearInterval(timer); timer = null; } }
   function restart() { if (slides.length > 1 && !reduce) start(); }
