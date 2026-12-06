@@ -6,14 +6,16 @@
   },
   "reviews": [
     { "name": "Aleksandra S.", "source": "Google", "rating": 5, "text": "Omg by far the best crepes ever. If there was a 10 star rating I would definitely give it." },
+    { "name": "Amy R.", "source": "Facebook", "rating": null, "text": "Best. Crepes. Ever. Highly Recommend!!" },
     { "name": "Cynthia R.", "source": "Yelp", "rating": null, "text": "If I could give this food truck 100 stars, I would. The quality is so beyond outstanding that they could absolutely drive up to 5th avenue and be a restaurant." },
     { "name": "Simeon K.", "source": "Google", "rating": 5, "text": "Wow!!! Such amazing food and wonderful people!!! The iced banana bread latte is a MUST!!" },
+    { "name": "Ashley D.", "source": "Facebook", "rating": null, "text": "The Fifth Ave Steak and the lemonade is amazing!!! I was craving it for a full month and was so happy to see them again today! My 4yr old also fell in love with everything as well, highly recommend for everyone. ❤️" },
     { "name": "Ton I.", "source": "Google", "rating": 5, "text": "I had the 5th Ave steak crepe and the sauce was to die for. Will def be back soon ❤️❤️❤️" },
-    { "name": "Angelina A.", "source": "Google", "rating": 5, "text": "Absolutely love Coastal Creperie! The crepes are delicious, the coffee is amazing, and their matcha..." },
+    { "name": "Andrew L.", "source": "Facebook", "rating": null, "text": "Absolutely delicious!! I was very impressed and would recommend!" },
     { "name": "Collin G.", "source": "Yelp", "rating": null, "text": "best crépe I've had, very good! You will not be disappointed! The service is amazing as Well" },
-    { "name": "Mark A.", "source": "Google", "rating": 5, "text": "I will never be okay with normal coffee again, her coffee has raised my standards for a good brew by..." },
+    { "name": "Olga B.", "source": "Facebook", "rating": null, "text": "Delicious crepes with a great variety of fillings and amazing, aromatic coffee. My family loved the creative hot and cold drinks as well. Our entire order was prepared and served very quickly, and they took the time to clarify details, which shows excellent customer service." },
     { "name": "Mike M.", "source": "Google", "rating": 5, "text": "So many interesting crepes to enjoy like this yummy crepe filled with Nutella and banana." },
-    { "name": "Tatyana B.", "source": "Google", "rating": 5, "text": "The crepes were delicious, and the coffee was absolutely amazing!" },
+    { "name": "Joshua V.", "source": "Facebook", "rating": null, "text": "This has to be one of the best crepes in naples very nice and fresh." },
     { "name": "Ronald T.", "source": "Google", "rating": 5, "text": "Simply delicious!!" }
   ]
 }

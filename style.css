@@ -1394,6 +1394,7 @@
   }
   .reviews__stage{
     display:grid;
+    min-height:340px;
     background:#fff;
     border:1px solid var(--line);
     border-radius:14px;
@@ -1479,8 +1480,9 @@
   @media (max-width:900px){
     .reviews{padding:10px 22px 60px;}
     .reviews h2{font-size:2rem;}
+    .reviews__stage{min-height:360px;}
     .reviews__slide{padding:28px 20px 26px;}
-    .reviews__slide blockquote{font-size:1.4rem;}
+    .reviews__slide blockquote{font-size:1.28rem;}
   }
   @media (prefers-reduced-motion: reduce){
     .reviews__slide,
