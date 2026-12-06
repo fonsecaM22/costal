@@ -442,7 +442,7 @@ if (findUsBtn) {
         behavior: 'smooth'
       });
     } else {
-      window.location.href = 'index.html#schedule';
+      window.location.href = '/#schedule';
     }
   });
 }
@@ -795,6 +795,14 @@ if (hasScheduleUi || hasTodayCard) {
             <p>We received your booking request and will get back to you soon.</p>
           </div>
         `;
+
+        try {
+          if (typeof gtag === 'function') {
+            gtag('event', 'booking_request');
+          }
+        } catch (trackErr) {
+          console.warn('Booking event tracking error:', trackErr);
+        }
       } catch (err) {
         console.warn('Booking form error:', err);
         bookingStatus.innerHTML = 'Sorry, something went wrong sending your booking request. Please email us at <a href="mailto:coastalcreperie@gmail.com">coastalcreperie@gmail.com</a> or call 951-522-1260.';
@@ -809,3 +817,18 @@ if (hasScheduleUi || hasTodayCard) {
       if (wrap && e.target.checkValidity()) wrap.classList.remove('invalid');
     });
   }
+
+
+  // Track Square gift-card button clicks (all pages)
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest && e.target.closest('a[href]');
+    if (!link) return;
+    if (!/app\.squareup\.com\/gift\//i.test(link.href)) return;
+    try {
+      if (typeof gtag === 'function') {
+        gtag('event', 'gift_card_click', { link_url: link.href });
+      }
+    } catch (trackErr) {
+      console.warn('Gift card event tracking error:', trackErr);
+    }
+  });
