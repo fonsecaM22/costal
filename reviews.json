@@ -1,0 +1,19 @@
+{
+  "google": {
+    "rating": "5.0",
+    "count": 10,
+    "url": "https://www.google.com/maps?cid=1665051108159599121"
+  },
+  "reviews": [
+    { "name": "Aleksandra S.", "source": "Google", "rating": 5, "text": "Omg by far the best crepes ever. If there was a 10 star rating I would definitely give it." },
+    { "name": "Cynthia R.", "source": "Yelp", "rating": null, "text": "If I could give this food truck 100 stars, I would. The quality is so beyond outstanding that they could absolutely drive up to 5th avenue and be a restaurant." },
+    { "name": "Simeon K.", "source": "Google", "rating": 5, "text": "Wow!!! Such amazing food and wonderful people!!! The iced banana bread latte is a MUST!!" },
+    { "name": "Ton I.", "source": "Google", "rating": 5, "text": "I had the 5th Ave steak crepe and the sauce was to die for. Will def be back soon ❤️❤️❤️" },
+    { "name": "Angelina A.", "source": "Google", "rating": 5, "text": "Absolutely love Coastal Creperie! The crepes are delicious, the coffee is amazing, and their matcha..." },
+    { "name": "Collin G.", "source": "Yelp", "rating": null, "text": "best crépe I've had, very good! You will not be disappointed! The service is amazing as Well" },
+    { "name": "Mark A.", "source": "Google", "rating": 5, "text": "I will never be okay with normal coffee again, her coffee has raised my standards for a good brew by..." },
+    { "name": "Mike M.", "source": "Google", "rating": 5, "text": "So many interesting crepes to enjoy like this yummy crepe filled with Nutella and banana." },
+    { "name": "Tatyana B.", "source": "Google", "rating": 5, "text": "The crepes were delicious, and the coffee was absolutely amazing!" },
+    { "name": "Ronald T.", "source": "Google", "rating": 5, "text": "Simply delicious!!" }
+  ]
+}
