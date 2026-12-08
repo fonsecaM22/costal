@@ -322,7 +322,16 @@
         "dow": "FRI",
         "date": 11,
         "mon": "Dec",
-        "closed": true
+        "name": "The Village School of Naples",
+        "address": "6000 Goodlette-Frank Rd, Naples",
+        "hours": "10:30 AM – 2:00 PM",
+        "note": "Lunch crepes at The Village School of Naples",
+        "secondLocation": {
+          "name": "The Pearl at Founders Square",
+          "address": "8820 Walter Wy, Naples",
+          "hours": "5:00 PM – 8:00 PM",
+          "note": "Dinner crepes at The Pearl at Founders Square"
+        }
       },
       {
         "dow": "SAT",
@@ -339,43 +348,70 @@
         "dow": "SUN",
         "date": 13,
         "mon": "Dec",
-        "closed": true
+        "name": "Private event",
+        "address": "",
+        "hours": "12:00 PM – 2:00 PM",
+        "note": "Private event"
       },
       {
         "dow": "MON",
         "date": 14,
         "mon": "Dec",
-        "closed": true
+        "name": "Eagle's Nest Beach Resort, a Hilton Grand Vacations Club",
+        "address": "410 S Collier Blvd, Marco Island",
+        "hours": "9:00 AM – 1:00 PM",
+        "note": "Morning crepes at Eagle's Nest Beach Resort, a Hilton Grand Vacations Club"
       },
       {
         "dow": "TUE",
         "date": 15,
         "mon": "Dec",
-        "closed": true
+        "name": "10X Addison Place",
+        "address": "8633 Addison Pl Cir, Naples",
+        "hours": "4:00 PM – 7:00 PM",
+        "note": "Dinner crepes at 10X Addison Place"
       },
       {
         "dow": "WED",
         "date": 16,
         "mon": "Dec",
-        "closed": true
+        "name": "Gulf Coast Medical Center",
+        "address": "13681 Doctors Way, Fort Myers",
+        "hours": "7:00 AM – 10:00 AM",
+        "note": "Crepes and Coffee at Gulf Coast Medical Center",
+        "secondLocation": {
+          "name": "Inspira Apartments",
+          "address": "7425 Inspira Cir, Naples",
+          "hours": "5:00 PM – 8:00 PM",
+          "note": "Dinner crepes at Inspira Apartments"
+        }
       },
       {
         "dow": "THU",
         "date": 17,
         "mon": "Dec",
-        "closed": true
+        "name": "Springs at Hammock Cove Apartments",
+        "address": "4360 Petal Dr, Naples",
+        "hours": "4:00 PM – 7:00 PM",
+        "note": "Dinner crepes at Springs at Hammock Cove Apartments"
       },
       {
         "dow": "FRI",
         "date": 18,
         "mon": "Dec",
-        "closed": true
+        "name": "Venture Church Farmers Market",
+        "address": "14601 Tamiami Trl E, Naples",
+        "hours": "8:00 AM – 1:00 PM",
+        "note": "Crepes and Coffee at Venture Church Farmers Market"
       },
       {
         "dow": "SAT",
         "date": 19,
         "mon": "Dec",
-        "closed": true
+        "name": "Fort Myers Farmers Market",
+        "address": "2149 First St, Fort Myers",
+        "hours": "9:00 AM – 1:00 PM",
+        "note": "Crepes and Coffee at Fort Myers Farmers Market"
       }
     ],
     "2026-12-20": [
@@ -383,7 +419,10 @@
         "dow": "SUN",
         "date": 20,
         "mon": "Dec",
-        "closed": true
+        "name": "Eagle's Nest Beach Resort, a Hilton Grand Vacations Club",
+        "address": "410 S Collier Blvd, Marco Island",
+        "hours": "9:00 AM – 1:00 PM",
+        "note": "Morning crepes at Eagle's Nest Beach Resort, a Hilton Grand Vacations Club"
       },
       {
         "dow": "MON",
