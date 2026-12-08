@@ -422,7 +422,13 @@
         "name": "Eagle's Nest Beach Resort, a Hilton Grand Vacations Club",
         "address": "410 S Collier Blvd, Marco Island",
         "hours": "9:00 AM – 1:00 PM",
-        "note": "Morning crepes at Eagle's Nest Beach Resort, a Hilton Grand Vacations Club"
+        "note": "Morning crepes at Eagle's Nest Beach Resort, a Hilton Grand Vacations Club",
+        "secondLocation": {
+          "name": "Gulf Coast Medical Center",
+          "address": "13681 Doctors Way, Fort Myers",
+          "hours": "9:00 PM – 1:00 AM",
+          "note": "Night crepes at Gulf Coast Medical Center"
+        }
       },
       {
         "dow": "MON",
@@ -466,7 +472,10 @@
         "dow": "SUN",
         "date": 27,
         "mon": "Dec",
-        "closed": true
+        "name": "Gulf Coast Medical Center",
+        "address": "13681 Doctors Way, Fort Myers",
+        "hours": "9:00 PM – 1:00 AM",
+        "note": "Night crepes at Gulf Coast Medical Center"
       },
       {
         "dow": "MON",
