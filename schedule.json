@@ -513,6 +513,52 @@
         "mon": "Jan",
         "closed": true
       }
+    ],
+    "2027-01-03": [
+      {
+        "dow": "SUN",
+        "date": 3,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "MON",
+        "date": 4,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "TUE",
+        "date": 5,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "WED",
+        "date": 6,
+        "mon": "Jan",
+        "name": "Private event",
+        "hours": "5:00 PM – 7:00 PM",
+        "note": "Private event"
+      },
+      {
+        "dow": "THU",
+        "date": 7,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "FRI",
+        "date": 8,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "SAT",
+        "date": 9,
+        "mon": "Jan",
+        "closed": true
+      }
     ]
   }
 }
