@@ -819,6 +819,84 @@ if (hasScheduleUi || hasTodayCard) {
   }
 
 
+  // ---- Subscribe form (FormSubmit AJAX, same as booking form) ----
+  const subscribeForm = document.getElementById('subscribeForm');
+
+  if (subscribeForm) {
+    const subscribeSubmit = document.getElementById('subscribeSubmit');
+    const subscribeStatus = document.getElementById('subscribeStatus');
+
+    subscribeForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      subscribeStatus.textContent = '';
+      subscribeStatus.className = 'subscribe__status';
+
+      const emailField = subscribeForm.querySelector('input[type="email"]');
+      const emailWrap = emailField.closest('.subscribe__field');
+      if (!emailField.checkValidity()) {
+        emailWrap.classList.add('invalid');
+        subscribeStatus.textContent = 'Please enter a valid email address.';
+        subscribeStatus.classList.add('error');
+        emailField.focus();
+        return;
+      }
+      emailWrap.classList.remove('invalid');
+
+      const data = Object.fromEntries(new FormData(subscribeForm).entries());
+      if (data._honey) return;
+
+      data._subject = 'New website subscriber';
+      data._template = 'table';
+      data._captcha = 'false';
+
+      subscribeSubmit.disabled = true;
+      subscribeSubmit.textContent = 'Sending...';
+
+      try {
+        const response = await fetch('https://formsubmit.co/ajax/coastalcreperie@gmail.com', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify(data)
+        });
+        const result = await response.json().catch(() => ({}));
+
+        if (!response.ok || String(result.success) !== 'true') {
+          throw new Error(result.message || 'HTTP ' + response.status);
+        }
+
+        subscribeForm.innerHTML = `
+          <div class="subscribe__thanks">
+            <h3>Thank you for subscribing!</h3>
+            <p>You are on the list. We will keep you posted on news, updates, deals and promotions.</p>
+          </div>
+        `;
+
+        try {
+          if (typeof gtag === 'function') {
+            gtag('event', 'subscribe_signup');
+          }
+        } catch (trackErr) {
+          console.warn('Subscribe event tracking error:', trackErr);
+        }
+      } catch (err) {
+        console.warn('Subscribe form error:', err);
+        subscribeStatus.innerHTML = 'Sorry, something went wrong. Please try again, or email us at <a href="mailto:coastalcreperie@gmail.com">coastalcreperie@gmail.com</a>.';
+        subscribeStatus.classList.add('error');
+        subscribeSubmit.disabled = false;
+        subscribeSubmit.textContent = 'Subscribe';
+      }
+    });
+
+    subscribeForm.addEventListener('input', (e) => {
+      if (e.target.type === 'email' && e.target.checkValidity()) {
+        e.target.closest('.subscribe__field').classList.remove('invalid');
+      }
+    });
+  }
+
   // Track Square gift-card button clicks (all pages)
   document.addEventListener('click', (e) => {
     const link = e.target.closest && e.target.closest('a[href]');
