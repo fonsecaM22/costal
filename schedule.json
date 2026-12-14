@@ -366,10 +366,7 @@
         "dow": "TUE",
         "date": 15,
         "mon": "Dec",
-        "name": "10X Addison Place",
-        "address": "8633 Addison Pl Cir, Naples",
-        "hours": "4:00 PM – 7:00 PM",
-        "note": "Dinner crepes at 10X Addison Place"
+        "closed": true
       },
       {
         "dow": "WED",
@@ -402,7 +399,13 @@
         "name": "Venture Church Farmers Market",
         "address": "14601 Tamiami Trl E, Naples",
         "hours": "8:00 AM – 1:00 PM",
-        "note": "Crepes and Coffee at Venture Church Farmers Market"
+        "note": "Crepes and Coffee at Venture Church Farmers Market",
+        "secondLocation": {
+          "name": "10X Addison Place",
+          "address": "8633 Addison Pl Cir, Naples",
+          "hours": "4:00 PM – 7:00 PM",
+          "note": "Dinner crepes at 10X Addison Place"
+        }
       },
       {
         "dow": "SAT",
