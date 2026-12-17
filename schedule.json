@@ -405,6 +405,12 @@
           "address": "8633 Addison Pl Cir, Naples",
           "hours": "4:00 PM – 7:00 PM",
           "note": "Dinner crepes at 10X Addison Place"
+        },
+        "thirdLocation": {
+          "name": "Alchemist Kava",
+          "address": "4121 Tamiami Trl E, Naples",
+          "hours": "7:30 PM – 11:30 PM",
+          "note": "Evening crepes at Alchemist Kava"
         }
       },
       {
@@ -431,6 +437,12 @@
           "address": "13681 Doctors Way, Fort Myers",
           "hours": "9:00 PM – 1:00 AM",
           "note": "Night crepes at Gulf Coast Medical Center"
+        },
+        "thirdLocation": {
+          "name": "Seacrest Country Day School",
+          "address": "7100 Davis Blvd, Naples",
+          "hours": "3:30 PM – 5:30 PM",
+          "note": "Crepes at Seacrest Country Day School"
         }
       },
       {
@@ -443,7 +455,10 @@
         "dow": "TUE",
         "date": 22,
         "mon": "Dec",
-        "closed": true
+        "name": "Private event",
+        "hours": "11:00 AM – 2:00 PM",
+        "note": "Private event",
+        "address": ""
       },
       {
         "dow": "WED",
@@ -455,7 +470,10 @@
         "dow": "THU",
         "date": 24,
         "mon": "Dec",
-        "closed": true
+        "name": "Private event",
+        "hours": "5:00 PM – 7:00 PM",
+        "note": "Private event",
+        "address": ""
       },
       {
         "dow": "FRI",
@@ -467,7 +485,10 @@
         "dow": "SAT",
         "date": 26,
         "mon": "Dec",
-        "closed": true
+        "name": "Fort Myers Farmers Market",
+        "address": "2149 First St, Fort Myers",
+        "hours": "9:00 AM – 1:00 PM",
+        "note": "Crepes and Coffee at Fort Myers Farmers Market"
       }
     ],
     "2026-12-27": [
@@ -475,34 +496,52 @@
         "dow": "SUN",
         "date": 27,
         "mon": "Dec",
-        "name": "Gulf Coast Medical Center",
-        "address": "13681 Doctors Way, Fort Myers",
-        "hours": "9:00 PM – 1:00 AM",
-        "note": "Night crepes at Gulf Coast Medical Center"
+        "name": "Eagle's Nest Beach Resort, a Hilton Grand Vacations Club",
+        "address": "410 S Collier Blvd, Marco Island",
+        "hours": "9:00 AM – 1:00 PM",
+        "note": "Morning crepes at Eagle's Nest Beach Resort, a Hilton Grand Vacations Club",
+        "secondLocation": {
+          "name": "Gulf Coast Medical Center",
+          "address": "13681 Doctors Way, Fort Myers",
+          "hours": "9:00 PM – 1:00 AM",
+          "note": "Night crepes at Gulf Coast Medical Center"
+        }
       },
       {
         "dow": "MON",
         "date": 28,
         "mon": "Dec",
-        "closed": true
+        "name": "Bonita Del Sol",
+        "address": "10133 Seaside Way, Bonita Springs",
+        "hours": "8:00 AM – 11:00 AM",
+        "note": "Morning crepes and coffee at Bonita Del Sol"
       },
       {
         "dow": "TUE",
         "date": 29,
         "mon": "Dec",
-        "closed": true
+        "name": "Swell by Soltura",
+        "address": "26502 Longboard Dr, Bonita Springs",
+        "hours": "9:00 AM – 12:00 PM",
+        "note": "Morning crepes and coffee at Swell by Soltura"
       },
       {
         "dow": "WED",
         "date": 30,
         "mon": "Dec",
-        "closed": true
+        "name": "Gulf Coast Medical Center",
+        "address": "13681 Doctors Way, Fort Myers",
+        "hours": "7:00 AM – 10:00 AM",
+        "note": "Crepes and Coffee at Gulf Coast Medical Center"
       },
       {
         "dow": "THU",
         "date": 31,
         "mon": "Dec",
-        "closed": true
+        "name": "Bonita Del Sol",
+        "address": "10133 Seaside Way, Bonita Springs",
+        "hours": "8:00 AM – 12:00 PM",
+        "note": "Morning crepes and coffee at Bonita Del Sol"
       },
       {
         "dow": "FRI",

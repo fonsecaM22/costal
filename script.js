@@ -116,37 +116,35 @@ function getActiveLocation(stop) {
     isSecond: false
   };
 
-  // Accept "secondLocation" (preferred) or the older "second location" key.
-  const secondStop = stop.secondLocation || stop['second location'];
+  const extraStops = getExtraStops(stop);
 
-  if (!secondStop) return primary;
+  if (!extraStops.length) return primary;
 
-  const second = {
-    name: secondStop.name,
-    address: secondStop.address,
-    hours: secondStop.hours,
-    note: secondStop.note,
+  // All of the day's stops, in time order
+  const all = [primary].concat(extraStops.map(x => ({
+    name: x.name,
+    address: x.address,
+    hours: x.hours,
+    note: x.note,
     isSecond: true
-  };
+  }))).sort((a, b) => parseHoursRange(a.hours).start - parseHoursRange(b.hours).start);
 
   const nowMin = getNowMinutes();
-  const primaryRange = parseHoursRange(stop.hours);
-  const secondRange = parseHoursRange(secondStop.hours);
 
-  if (isWithinRange(nowMin, secondRange.start, secondRange.end)) return second;
-  if (isWithinRange(nowMin, primaryRange.start, primaryRange.end)) return primary;
-
-  const primaryIsFirst = primaryRange.start <= secondRange.start;
-  const firstLoc = primaryIsFirst ? primary : second;
-  const firstRange = primaryIsFirst ? primaryRange : secondRange;
-  const lastLoc = primaryIsFirst ? second : primary;
-  const lastRange = primaryIsFirst ? secondRange : primaryRange;
-
-  if (nowMin < firstRange.start) {
-    return firstLoc;
+  for (const loc of all) {
+    const r = parseHoursRange(loc.hours);
+    if (isWithinRange(nowMin, r.start, r.end)) return loc;
   }
 
-  return lastLoc;
+  // Otherwise the next stop coming up, or the last stop once all are done
+  const upcoming = all.find(loc => nowMin < parseHoursRange(loc.hours).start);
+  return upcoming || all[all.length - 1];
+}
+
+// Extra stops on a day: "secondLocation" (or older "second location") and "thirdLocation"
+function getExtraStops(stop) {
+  const secondStop = stop.secondLocation || stop['second location'];
+  return [secondStop, stop.thirdLocation].filter(Boolean);
 }
 
 function updateTodayCard(){
@@ -259,7 +257,8 @@ function renderDayStrip() {
       'day__card' +
       (i === selectedIndex ? ' selected' : '');
 
-    const hasTwo = !stop.closed && !!(stop.secondLocation || stop['second location']);
+    const extraCount = stop.closed ? 0 : getExtraStops(stop).length;
+    const hasTwo = extraCount > 0;
 
     if (hasTwo) card.classList.add('has-two');
 
@@ -267,7 +266,7 @@ function renderDayStrip() {
       <span class="dow">${stop.dow}</span>
       <span class="date">${stop.date}</span>
       <span class="mon">${stop.mon}</span>
-      ${hasTwo ? '<span class="stops__badge">2 stops</span>' : ''}
+      ${hasTwo ? `<span class="stops__badge">${extraCount + 1} stops</span>` : ''}
     `;
 
     card.addEventListener('click', () => {
@@ -316,10 +315,10 @@ function escapeHtml(str) {
   }[c]));
 }
 
-function renderTwoStops(stop, secondStop) {
+function renderTwoStops(stop) {
   const stops = [
     { name: stop.name, address: stop.address, hours: stop.hours, note: stop.note },
-    { name: secondStop.name, address: secondStop.address, hours: secondStop.hours, note: secondStop.note }
+    ...getExtraStops(stop).map(x => ({ name: x.name, address: x.address, hours: x.hours, note: x.note }))
   ].sort((a, b) => parseHoursRange(a.hours).start - parseHoursRange(b.hours).start);
 
   // Only today (on the current week) gets "Now serving" / "Up next"
@@ -352,15 +351,15 @@ function renderTwoStops(stop, secondStop) {
         ${i === highlight ? `<span class="stop__status"><span class="dot"></span>${status}</span>` : ''}
       </div>
       <h3 class="stop__name">${escapeHtml(s.name)}</h3>
-      <div class="row">
+      ${s.address ? `<div class="row">
         ${ICON_LOCATION}
         <span>${escapeHtml(s.address)}</span>
-      </div>
+      </div>` : ''}
       <div class="row">
         ${ICON_CLOCK}
         <span>${escapeHtml(s.hours)}</span>
       </div>
-      <button class="maps__btn btn" data-address="${escapeHtml(s.address)}">Open in Maps</button>
+      ${s.address ? `<button class="maps__btn btn" data-address="${escapeHtml(s.address)}">Open in Maps</button>` : ''}
     </div>
   `).join('');
 
@@ -389,12 +388,10 @@ function updatePanel() {
     return;
   }
 
-  // Days with two stops show both as equal blocks
-  const secondStop = stop.secondLocation || stop['second location'];
-
-  if (secondStop) {
+  // Days with two or three stops show all of them as equal blocks
+  if (getExtraStops(stop).length) {
     setTwoStopMode(true);
-    renderTwoStops(stop, secondStop);
+    renderTwoStops(stop);
     return;
   }
 
@@ -402,10 +399,13 @@ function updatePanel() {
 
   stopName.textContent = stop.name;
   stopNote.textContent = stop.note;
-  stopAddress.textContent = stop.address;
+  stopAddress.textContent = stop.address || '';
+  // Hide the address row when there is no public address (private events)
+  stopAddress.closest('.row').style.display = stop.address ? '' : 'none';
   stopHours.textContent = stop.hours;
 
-  mapsBtn.style.display = 'inline-flex';
+  // Private events have no public address
+  mapsBtn.style.display = stop.address ? 'inline-flex' : 'none';
 
   mapsBtn.onclick = () => openMaps(stop.address);
 }
