@@ -32,4 +32,10 @@
        <changefreq>monthly</changefreq>
        <priority>0.6000</priority>
   </url>
+  <url>
+       <loc>https://coastalcreperie.com/privacy.html</loc>
+       <lastmod>2026-12-21</lastmod>
+       <changefreq>monthly</changefreq>
+       <priority>0.3000</priority>
+  </url>
 </urlset>

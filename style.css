@@ -1664,3 +1664,80 @@
     .subscribe__form{grid-template-columns:1fr;}
     .subscribe__submit{justify-self:center;padding:14px 44px;}
   }
+
+  /* ---------- PRIVACY POLICY ---------- */
+  .privacy-section{
+    background:var(--sand);
+    padding:80px 48px;
+  }
+  .privacy-copy{
+    max-width:760px;
+    margin:0 auto;
+    background:var(--white);
+    border:1px solid var(--gold);
+    border-radius:10px;
+    padding:48px 52px;
+  }
+  .privacy__title{
+    color:var(--navy-deep);
+    font-size:2.9rem;
+    line-height:1.15;
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  .privacy__updated{
+    color:var(--muted);
+    font-size:.9rem;
+    margin-bottom:28px;
+  }
+  .privacy-copy h2{
+    color:var(--gold-text);
+    font-size:1.7rem;
+    line-height:1.2;
+    margin:30px 0 10px;
+  }
+  .privacy-copy p,
+  .privacy-copy li{
+    color:var(--ink);
+    font-size:1rem;
+    line-height:1.7;
+  }
+  .privacy-copy p{margin-bottom:12px;}
+  .privacy-copy ul{
+    list-style:disc;
+    padding-left:22px;
+    margin-bottom:12px;
+  }
+  .privacy-copy li{margin-bottom:8px;}
+  .privacy-copy a{
+    color:var(--teal-text);
+    text-decoration:underline;
+    text-underline-offset:2px;
+  }
+  .privacy-copy a:focus-visible{outline:2px solid var(--navy-deep);outline-offset:2px;}
+  @media (max-width:860px){
+    .privacy-section{padding:40px 16px;}
+    .privacy-copy{padding:32px 22px;}
+    .privacy__title{font-size:2.2rem;}
+    .privacy-copy h2{font-size:1.5rem;}
+  }
+
+  /* ---------- FOOTER + SIGNUP PRIVACY LINKS ---------- */
+  .footer-fine .footer-privacy{
+    color:#fff;
+    text-decoration:underline;
+    text-underline-offset:3px;
+    white-space:nowrap;
+  }
+  .footer-fine .footer-privacy:hover{color:var(--gold);}
+  .footer-fine .footer-privacy:focus-visible{outline:2px solid #fff;outline-offset:2px;}
+  .subscribe__privacy{
+    margin-top:16px;
+    font-size:.85rem;
+    color:var(--muted);
+  }
+  .subscribe__privacy a{
+    color:var(--teal-text);
+    text-decoration:underline;
+    text-underline-offset:2px;
+  }
