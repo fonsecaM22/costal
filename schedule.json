@@ -464,7 +464,10 @@
         "dow": "WED",
         "date": 23,
         "mon": "Dec",
-        "closed": true
+        "name": "Private event",
+        "hours": "11:00 AM – 1:00 PM",
+        "note": "Private event",
+        "address": ""
       },
       {
         "dow": "THU",
