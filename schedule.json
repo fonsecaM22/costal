@@ -464,10 +464,10 @@
         "dow": "WED",
         "date": 23,
         "mon": "Dec",
-        "name": "Private event",
+        "name": "Clayton Ct Offices",
+        "address": "5244 Clayton Ct, Fort Myers, FL 33907",
         "hours": "11:00 AM – 1:00 PM",
-        "note": "Private event",
-        "address": ""
+        "note": "Crepes and Coffee at Clayton Ct Offices"
       },
       {
         "dow": "THU",
