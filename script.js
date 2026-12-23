@@ -877,6 +877,7 @@ if (hasScheduleUi || hasTodayCard) {
         try {
           if (typeof gtag === 'function') {
             gtag('event', 'subscribe_signup');
+            gtag('event', 'newsletter_signup');
           }
         } catch (trackErr) {
           console.warn('Subscribe event tracking error:', trackErr);
@@ -908,5 +909,23 @@ if (hasScheduleUi || hasTodayCard) {
       }
     } catch (trackErr) {
       console.warn('Gift card event tracking error:', trackErr);
+    }
+  });
+
+  // Track phone (tel:) and email (mailto:) link clicks on all pages
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest && e.target.closest('a[href]');
+    if (!link) return;
+    const href = (link.getAttribute('href') || '').trim().toLowerCase();
+    let eventName = null;
+    if (href.startsWith('tel:')) eventName = 'phone_click';
+    else if (href.startsWith('mailto:')) eventName = 'email_click';
+    if (!eventName) return;
+    try {
+      if (typeof gtag === 'function') {
+        gtag('event', eventName, { link_url: link.href });
+      }
+    } catch (trackErr) {
+      console.warn('Contact link event tracking error:', trackErr);
     }
   });

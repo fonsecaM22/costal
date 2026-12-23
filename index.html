@@ -52,7 +52,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&display=swap"></noscript>
-<link rel="preload" as="image" href="assets/background.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/background-mobile.webp" type="image/webp" fetchpriority="high" media="(max-width: 900px)">
+<link rel="preload" as="image" href="assets/background.webp" type="image/webp" fetchpriority="high" media="(min-width: 901px)">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -136,6 +137,7 @@
 
 <section class="main">
   <picture class="main__picture">
+    <source media="(max-width: 900px)" srcset="assets/background-mobile.webp" type="image/webp">
     <source srcset="assets/background.webp" type="image/webp">
     <img src="assets/background.jpg" class="main__image" alt="Calm Gulf Coast water at sunset in Southwest Florida"
     width="2000"
@@ -271,7 +273,7 @@
 <footer>
   <figure class="footer__logo">
     <a href="/">
-    <img src="assets/logo-250.webp" alt="Coastal Créperie logo" width="250" height="249">
+    <img src="assets/logo-250.webp" alt="Coastal Créperie logo" width="250" height="249" loading="lazy" decoding="async">
     </a>
   </figure>
   <h2>Most crepe trucks and restaurants cut corners - We don't.</h2>
