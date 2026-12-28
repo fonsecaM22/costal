@@ -553,7 +553,10 @@
         "dow": "SAT",
         "date": 2,
         "mon": "Jan",
-        "closed": true
+        "name": "Fort Myers Farmers Market",
+        "address": "2149 First St, Fort Myers",
+        "hours": "9:00 AM – 1:00 PM",
+        "note": "Crepes and Coffee at Fort Myers Farmers Market"
       }
     ],
     "2027-01-03": [
@@ -561,7 +564,10 @@
         "dow": "SUN",
         "date": 3,
         "mon": "Jan",
-        "closed": true
+        "name": "Eagle's Nest Beach Resort, a Hilton Grand Vacations Club",
+        "address": "410 S Collier Blvd, Marco Island",
+        "hours": "9:00 AM – 1:00 PM",
+        "note": "Morning crepes at Eagle's Nest Beach Resort, a Hilton Grand Vacations Club"
       },
       {
         "dow": "MON",
@@ -580,6 +586,7 @@
         "date": 6,
         "mon": "Jan",
         "name": "Private event",
+        "address": "",
         "hours": "5:00 PM – 7:00 PM",
         "note": "Private event"
       },
@@ -587,7 +594,10 @@
         "dow": "THU",
         "date": 7,
         "mon": "Jan",
-        "closed": true
+        "name": "Isles of Collier Preserve",
+        "address": "5570 Tobago Blvd, Naples",
+        "hours": "8:00 AM – 11:30 AM",
+        "note": "Morning crepes and coffee at Isles of Collier Preserve"
       },
       {
         "dow": "FRI",
@@ -599,7 +609,163 @@
         "dow": "SAT",
         "date": 9,
         "mon": "Jan",
+        "name": "Fort Myers Farmers Market",
+        "address": "2149 First St, Fort Myers",
+        "hours": "9:00 AM – 1:00 PM",
+        "note": "Crepes and Coffee at Fort Myers Farmers Market"
+      }
+    ],
+    "2027-01-10": [
+      {
+        "dow": "SUN",
+        "date": 10,
+        "mon": "Jan",
+        "name": "Eagle's Nest Beach Resort, a Hilton Grand Vacations Club",
+        "address": "410 S Collier Blvd, Marco Island",
+        "hours": "9:00 AM – 1:00 PM",
+        "note": "Morning crepes at Eagle's Nest Beach Resort, a Hilton Grand Vacations Club"
+      },
+      {
+        "dow": "MON",
+        "date": 11,
+        "mon": "Jan",
         "closed": true
+      },
+      {
+        "dow": "TUE",
+        "date": 12,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "WED",
+        "date": 13,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "THU",
+        "date": 14,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "FRI",
+        "date": 15,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "SAT",
+        "date": 16,
+        "mon": "Jan",
+        "name": "Fort Myers Farmers Market",
+        "address": "2149 First St, Fort Myers",
+        "hours": "9:00 AM – 1:00 PM",
+        "note": "Crepes and Coffee at Fort Myers Farmers Market"
+      }
+    ],
+    "2027-01-17": [
+      {
+        "dow": "SUN",
+        "date": 17,
+        "mon": "Jan",
+        "name": "Eagle's Nest Beach Resort, a Hilton Grand Vacations Club",
+        "address": "410 S Collier Blvd, Marco Island",
+        "hours": "9:00 AM – 1:00 PM",
+        "note": "Morning crepes at Eagle's Nest Beach Resort, a Hilton Grand Vacations Club"
+      },
+      {
+        "dow": "MON",
+        "date": 18,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "TUE",
+        "date": 19,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "WED",
+        "date": 20,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "THU",
+        "date": 21,
+        "mon": "Jan",
+        "name": "Isles of Collier Preserve",
+        "address": "5570 Tobago Blvd, Naples",
+        "hours": "8:00 AM – 11:30 AM",
+        "note": "Morning crepes and coffee at Isles of Collier Preserve"
+      },
+      {
+        "dow": "FRI",
+        "date": 22,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "SAT",
+        "date": 23,
+        "mon": "Jan",
+        "name": "Fort Myers Farmers Market",
+        "address": "2149 First St, Fort Myers",
+        "hours": "9:00 AM – 1:00 PM",
+        "note": "Crepes and Coffee at Fort Myers Farmers Market"
+      }
+    ],
+    "2027-01-24": [
+      {
+        "dow": "SUN",
+        "date": 24,
+        "mon": "Jan",
+        "name": "Eagle's Nest Beach Resort, a Hilton Grand Vacations Club",
+        "address": "410 S Collier Blvd, Marco Island",
+        "hours": "9:00 AM – 1:00 PM",
+        "note": "Morning crepes at Eagle's Nest Beach Resort, a Hilton Grand Vacations Club"
+      },
+      {
+        "dow": "MON",
+        "date": 25,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "TUE",
+        "date": 26,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "WED",
+        "date": 27,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "THU",
+        "date": 28,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "FRI",
+        "date": 29,
+        "mon": "Jan",
+        "closed": true
+      },
+      {
+        "dow": "SAT",
+        "date": 30,
+        "mon": "Jan",
+        "name": "Fort Myers Farmers Market",
+        "address": "2149 First St, Fort Myers",
+        "hours": "9:00 AM – 1:00 PM",
+        "note": "Crepes and Coffee at Fort Myers Farmers Market"
       }
     ]
   }
