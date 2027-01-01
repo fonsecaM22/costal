@@ -82,7 +82,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="style.css?v=20261221a">
+<link rel="stylesheet" href="style.css?v=20270101vote">
   <meta name="google-site-verification" content="bLrQ70BhtOHfRo4f6JGcfYjncdXDpcwfXr6_vzjK3Q4" />
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-W7FCZN6PLE"></script>
@@ -135,6 +135,27 @@
 </header>
 
 <main>
+<aside class="vote-strip" id="voteBanner" aria-label="Best of the Gulfshore 2027">
+  <div class="vote-strip__inner">
+    <p class="vote-strip__text">Love our crêpes? Vote for Coastal Crêperie as Best Food Truck in Gulfshore Life's Best of the Gulfshore 2027! Voting ends Jan 31.</p>
+    <div class="vote-strip__action">
+      <a class="vote-strip__btn" href="https://embed-1193688.secondstreetapp.com/embed/e842250c-ee43-4873-a001-6bbfe73e3bfe/gallery?category=6237477&amp;group=563707" target="_blank" rel="noopener noreferrer">Vote now</a>
+      <small class="vote-strip__hint">Write in Coastal Crêperie under Food Truck.</small>
+    </div>
+  </div>
+</aside>
+<script>
+(function () {
+  var banner = document.getElementById('voteBanner');
+  var end = Date.parse('2027-02-01T00:00:00-05:00');
+  function check() {
+    if (Date.now() >= end) banner.hidden = true;
+  }
+  check();
+  window.addEventListener('pageshow', check);
+})();
+</script>
+
 
 <section class="main">
   <picture class="main__picture">
