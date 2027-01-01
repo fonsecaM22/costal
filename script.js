@@ -473,7 +473,8 @@ if (hasScheduleUi || hasTodayCard) {
       items: [
         { name:'The Fifth Ave Steak', desc:'Grilled Tri-Tip Steak, Cheese, Tomatoes, Marinated Onion and Spring Mix', tags:'House-Made Signature Sauce · Crafted Daily', price:'$18.00', image:'./assets/fifth_steak.webp' },
         { name:'Naples Sunset Shrimp', desc:'Grilled Shrimp, Cheese, Arugula, Onion and Tomatoes', tags:'House-Made Signature Sauce · Crafted Daily', price:'$18.00', image:'./assets/shrimp.webp' },
-        { name:'Gulf Coast Chicken & Mushrooms', desc:'Grilled Chicken, Sauteed Mushrooms, Spring Mix, Cheese, Tomatoes and Onion', tags:'House-Made Signature Sauce · Crafted Daily', price:'$16.00', image:'./assets/coast_chicken.webp' },
+        { name:'Gulf Coast Chicken & Mushrooms', desc:'Grilled Chicken, Sautéed Mushrooms, Spring Mix, Cheese, Tomatoes and Onion', tags:'House-Made Signature Sauce · Crafted Daily', price:'$16.00', image:'./assets/coast_chicken.webp' },
+        { name:'Coastal Surf and Turf', desc:'Grilled Tri-Tip Steak, Grilled Shrimp, Parmesan Cheese, Cherry Tomatoes, Onions and Spring Mix', tags:'House-Made Signature Sauce · Crafted Daily', price:'$22.00', image:'' },
       ]
     },
     crepes: {
@@ -486,10 +487,11 @@ if (hasScheduleUi || hasTodayCard) {
         { name:'The Berry Bliss', desc:'Nutella, Fresh Berries, Dark Chocolate', tags:'Sweet', price:'$13.00', image:'./assets/berry_bliss.webp' },
         { name:'Nutella Strawberry', desc:'Nutella, Strawberries', tags:'Sweet', price:'$11.00' },
         { name:'Nutella Banana', desc:'Nutella, Bananas', tags:'Sweet', price:'$11.00', image:'./assets/banana_nutella.webp' },
+        { name:'Caramel Banana Crepe', desc:'Caramel, Bananas', tags:'Sweet', price:'$12.00' },
         { name:'Nutella Strawberry Banana', desc:'Nutella, Strawberries, Bananas', tags:'Sweet', price:'$12.00' },
         { name:'Campfire S’more', desc:'Nutella, Graham Crackers, Marshmallows', tags:'Sweet', price:'$12.00', image:'./assets/smores.webp' },
         { name:'Coco Bliss', desc:'Condensed Milk, Berries, Coconut Shavings, Chocolate Drizzle', tags:'Sweet', price:'$13.00', image:'./assets/coco.webp' },
-        { name:'Caramel Banana Crepe', desc:'Caramel, Bananas', tags:'Sweet', price:'$12.00' },
+        { name:'Strawberry Dubai Chocolate', desc:'Strawberries, Dubai Chocolate with Pistachio and Knafeh, Chocolate Drizzle', tags:'Sweet', price:'$15.00', image:'' },
       ]
     },
     savory_crepes: {
@@ -498,15 +500,15 @@ if (hasScheduleUi || hasTodayCard) {
       desc: 'Fresh, savory and folded to order.',
       image: './assets/capri_sun.webp',
       items: [
-        { name:'The Capri Sun', desc:'Fresh Mozzarella, Pesto Sauce, Tomatoes and Arugula. Add Chicken + $2', tags:'Savory', price:'$14.00', image:'./assets/capri_sun.webp' },
-        { name:'Naples Smoke & Cream', desc:'Smoked Salmon, Mascarpone, Arugula, Capers, Onion and Tomato', tags:'Savory', price:'$18.00' },
-        { name:'Breakfast Crepe', desc:'Cheese, Eggs, and your choice of Ham or Grilled Chicken', tags:'Savory · Breakfast', price:'$14.00' },
+        { name:'The Capri Sun', desc:'Fresh Mozzarella, Pesto Sauce, Tomatoes, Basil, and Arugula. Add Chicken + $2', tags:'Savory', price:'$14.00', image:'./assets/capri_sun.webp' },
+        { name:'Naples Smoke & Cream', desc:'Smoked Salmon, Mascarpone, Arugula, Capers and Onion', tags:'Savory', price:'$18.00' },
+        { name:'Breakfast Crepe', desc:'Cheese, Eggs, and your choice of ham or grilled chicken', tags:'Savory · Breakfast', price:'$14.00' },
       ]
     },
     coffee: {
-      label:'Coffee',
-      kicker:'Freshly roasted coffee',
-      desc:'Specialty coffee made with beans freshly roasted by a local roaster. Enjoy any latte hot or iced, and top it with vanilla cold foam. All lattes are 16oz. All signature lattes are $7.50.',
+      label: 'Coffee',
+      kicker: 'Freshly roasted coffee',
+      desc: 'Specialty coffee made with beans freshly roasted by a local roaster. Enjoy any latte hot or iced, and top it with vanilla or strawberry cold foam. All lattes are 16oz.',
       image: '',
       items: [
         { name:'Espresso', desc:'Classic', tags:'Classics', price:'$4.00' },
@@ -514,54 +516,61 @@ if (hasScheduleUi || hasTodayCard) {
         { name:'Latte', desc:'Classic, 16oz', tags:'Classics', price:'$6.00' },
         { name:'Americano', desc:'Classic', tags:'Classics', price:'$5.00' },
         { name:'Mocha', desc:'Classic, 16oz', tags:'Classics', price:'$7.00' },
-        { name:'Hot Chocolate', desc:'Classic', tags:'Classics', price:'$6.00' },
-        { name:'Cookie Butter Latte', desc:'Cookie Butter, 16oz', tags:'Signature Latte', price:'$7.50', image: './assets/coffee.webp' },
-        { name:'Caramel Drizzle Latte', desc:'Caramel, 16oz', tags:'Signature Latte', price:'$7.50', image: '' },
-        { name:'Banana Bread Latte', desc:'Banana Bread, 16oz', tags:'Signature Latte', price:'$7.50', image: './assets/coffee.webp' },
-        { name:'Gingerbread Cookie Latte', desc:'Gingerbread Cookie, 16oz', tags:'Signature Latte · Holiday', price:'$7.50', image: './assets/coffee.webp' },
-        { name:'S’mores Latte', desc:'S’mores, 16oz', tags:'Signature Latte', price:'$7.50', image: './assets/coffee.webp' },
-        { name:'Cardamom Bun Latte', desc:'Cardamom Bun, 16oz', tags:'Signature Latte', price:'$7.50', image: './assets/coffee.webp' },
-        { name:'Peppermint Mocha Latte', desc:'Peppermint Mocha, 16oz', tags:'Signature Latte · Holiday', price:'$7.50', image: './assets/coffee.webp' },
-        { name:'Cranberry Vanilla Latte', desc:'Cranberry Vanilla, 16oz', tags:'Signature Latte · Holiday', price:'$7.50', image: './assets/coffee.webp' },
+        { name:'Cookie Butter Latte', desc:'Cookie Butter, Vanilla Cream Top, Cookie Bits, 16oz', tags:'Signature Latte', price:'$8.50', image:'./assets/coffee.webp' },
+        { name:'Caramel Drizzle Latte', desc:'Caramel, 16oz', tags:'Signature Latte', price:'$7.50', image:'' },
+        { name:'Dulce de Leche Latte', desc:'Dulce de Leche, 16oz', tags:'Signature Latte', price:'$7.50', image:'' },
+        { name:'Blueberry White Mocha', desc:'Blueberry White Mocha, 16oz', tags:'Signature Latte', price:'$7.50', image:'' },
+        { name:'Banana Bread Latte', desc:'Banana Bread, 16oz', tags:'Signature Latte', price:'$7.50', image:'./assets/coffee.webp' },
+        { name:'Salted Maple Latte', desc:'With Vanilla Cream Top, 16oz', tags:'Signature Latte', price:'$8.50', image:'' },
+        { name:'Ferrero Rocher Latte', desc:'Chocolate, Roasted Hazelnut, Vanilla Cream Top, Walnut Bits, 16oz', tags:'Signature Latte', price:'$8.50', image:'' },
+        { name:'Spanish Pistachio Latte', desc:'Spanish Pistachio, 16oz', tags:'Signature Latte', price:'$7.50', image:'' },
       ]
     },
     matcha: {
-      label:'Matcha',
-      kicker:'First harvest ceremonial grade matcha',
-      desc:'Our matcha lattes are made with first harvest ceremonial grade matcha shipped from Kagoshima, Japan every few weeks. All matchas are 16oz. All signature matchas are $8.',
+      label: 'Matcha',
+      kicker: 'First harvest ceremonial grade matcha',
+      desc: 'Our matcha lattes are made with first harvest ceremonial grade matcha shipped from Kagoshima, Japan every few weeks. Classic is served hot or iced. All other matchas are served iced only. All matchas are 16oz.',
       image: '',
       items: [
-        { name:'Matcha', desc:'First harvest ceremonial grade matcha from Kagoshima, Japan, 16oz', tags:'Fresh', price:'$7.00', image: '' },
-        { name:'Islamorada Matcha', desc:'Mango + Guava', tags:'Signature Matcha', price:'$8.00', image: '' },
-        { name:'Jasmine Honey Matcha', desc:'Jasmine, Honey', tags:'Signature Matcha', price:'$8.00', image: '' },
-        { name:'Fruit Matcha', desc:'Mango, Strawberry, Raspberry, or Blueberry', tags:'Signature Matcha', price:'$8.00' },
-        { name:'Strawberry Vanilla Matcha', desc:'Strawberry, Vanilla', tags:'Signature Matcha', price:'$8.00' },
-        { name:'Banana Bread Matcha', desc:'Banana Bread', tags:'Signature Matcha', price:'$8.00' },
-        { name:'Cardamom Bun Matcha', desc:'Cardamom Bun', tags:'Signature Matcha', price:'$8.00' },
-        { name:'Cranberry Vanilla Matcha', desc:'Cranberry, Vanilla', tags:'Signature Matcha · Holiday', price:'$8.00' },
+        { name:'Classic Matcha', desc:'First harvest ceremonial grade matcha from Kagoshima, Japan, 16oz. Served hot or iced.', tags:'Fresh', price:'$7.00', image:'' },
+        { name:'Fruit Matcha', desc:'Choice of mango, strawberry, raspberry, blueberry, peach, or banana. Served iced only.', tags:'Signature Matcha', price:'$8.00' },
+        { name:'Islamorada Matcha', desc:'Guava + Mango. Served iced only.', tags:'Signature Matcha', price:'$8.00', image:'' },
+        { name:'Salted Maple Matcha', desc:'With Vanilla Cream Top. Served iced only.', tags:'Signature Matcha', price:'$9.00', image:'' },
+        { name:'Jasmine Honey Matcha', desc:'Jasmine, Honey. Served iced only.', tags:'Signature Matcha', price:'$8.00', image:'' },
+        { name:'Cookie Butter Matcha', desc:'Cookie Butter, Vanilla Cream Top, Cookie Bits. Served iced only.', tags:'Signature Matcha', price:'$9.00', image:'' },
+        { name:'Spanish Pistachio Matcha', desc:'Spanish Pistachio. Served iced only.', tags:'Signature Matcha', price:'$8.00', image:'' },
+      ]
+    },
+    chai: {
+      label: 'Chai',
+      kicker: 'Tea',
+      desc: 'Make your chai your own with a flavor boost or an espresso shot.',
+      image: '',
+      items: [
+        { name:'Coastal Chai Latte', desc:'Flavor boost +$2 adds any of our signature syrups. Espresso shot +$2 makes it dirty.', tags:'Chai', price:'$6.00', image:'' },
       ]
     },
     lemonade: {
-      label:'Refreshments',
-      kicker:'Freshly squeezed lemonade',
-      desc:'Fresh-squeezed lemons, 32oz.',
+      label: 'Refreshments',
+      kicker: 'Freshly squeezed lemonade',
+      desc: 'Fresh-squeezed lemons, 32oz.',
       image: './assets/lemonade.webp',
       items: [
-        { name:'Freshly Squeezed Lemonade', desc:'Regular, 32oz', tags:'Bright · Fresh', price:'$7.00', image: './assets/lemonade.webp' },
+        { name:'Freshly Squeezed Lemonade', desc:'Regular, 32oz', tags:'Bright · Fresh', price:'$7.00', image:'./assets/lemonade.webp' },
         { name:'Freshly Squeezed Lemonade with Flavor', desc:'Choose a flavor, 32oz', tags:'Bright · Fresh', price:'$8.00', image:'./assets/blue_raspberry.webp' },
-        { name:'Jalapeno Lemonade', desc:'Lemon, Jalapeno', tags:'Spicy · Fresh', price:'$8.00' },
+        { name:'Jalapeño Lemonade', desc:'Lemon, Jalapeño', tags:'Spicy · Fresh', price:'$8.00' },
         { name:'Sweet Tea Lemonade', desc:'Sweet Tea, Lemonade', tags:'Refreshing', price:'$7.50' },
       ]
     },
     additions: {
-      label:'Additions',
-      kicker:'Make it yours',
-      desc:'Extras for any drink.',
+      label: 'Additions',
+      kicker: 'Make it yours',
+      desc: 'Extras for any drink.',
       image: './assets/coffee.webp',
       items: [
         { name:'Espresso Shot', desc:'Extra shot', tags:'Addition', price:'$2.00' },
         { name:'Milk Options', desc:'Oat Milk or Almond Milk', tags:'Addition', price:'$0.75' },
-        { name:'Cold Foam', desc:'Vanilla', tags:'Addition', price:'$1.00' },
+        { name:'Cold Foam', desc:'Vanilla or Strawberry', tags:'Addition', price:'$1.00' },
         { name:'Flavored Syrups', desc:'Add a flavor', tags:'Addition', price:'$0.75' },
       ]
     }
